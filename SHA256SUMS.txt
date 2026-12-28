@@ -1,0 +1,11 @@
+# Raw stock XOS X6885-16.3.0.155SP15(OP006PF001AZ) EROFS partition images (from super.img)
+7402370153d5612a67eeadc2a5f847474c98a442ec76b3889996856e98f3adeb  images/odm_a.img
+ff0852910aa24b312b50d57b17d4f10141898164172a75ed85b789266652a890  images/odm_dlkm_a.img
+6a5e2c65130c13d2249b806c963c17cf08de016e8c7fd80211c18fcd3e705760  images/system_dlkm_a.img
+142fec9a299ef32dc11a8e8d7dd53adb4377932860244f869bc75aad0cc3086b  images/vendor_a.img
+8095ec727960e5641423db44832ebe2ba660805322d910c66b7c5b4953d1d4e7  images/vendor_dlkm_a.img
+
+# Audio + Dolby patched partition images (optional drop-in replacements; kept out of Git)
+# dfbb7594bbea55808bc17abe0ef5614bf178b3afeb919139bd5a2fceeaf42ccf  vendor_a_audio_dolby.img  (647467008 B, UUID 88e44085-d006-5a03-a3a4-52d9f3a75de1)
+# 6b9a143637b57544536c42d8b24d8ca9057978f2447d9a501b75669322d525cd  odm_a_audio_dolby.img     (849428480 B, UUID 949eb5e0-b5a2-5e13-a5f9-875cc256b592)
+62ca25885d5fbe956c5b4402406aeb58f73fb6e3929aadd9162f03f5a331350a  audio_dolby/dax-default.xml

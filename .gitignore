@@ -1,1 +1,3 @@
 images/*.img
+images/*.raw
+*.tmp
